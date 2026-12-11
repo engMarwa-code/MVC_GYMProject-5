@@ -95,6 +95,7 @@ namespace MVC_GYMProject_5.Controllers
 				return RedirectToAction(nameof(Index));
 			}
 		}
+
 		#endregion
 
 		#region Delete Trainer
